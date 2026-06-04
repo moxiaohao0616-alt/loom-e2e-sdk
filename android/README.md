@@ -25,7 +25,7 @@ android/
 cd android && ./gradlew assembleE2e   # 测试构建(E2E_SDK_ENABLED=true)
 ./gradlew assembleRelease                 # 正式构建(默认 false)
 ```
-产物 aar 供被测 App 以 Maven 坐标 / 模块依赖引入。坐标 `com.foru56.e2e:sdk-android`,版本取自 [`../VERSION`](../VERSION)。
+产物 aar 供被测 App 以 Maven 坐标 / 模块依赖引入。坐标 `io.github.moxiaohao0616-alt:sdk-android`,版本取自 [`../VERSION`](../VERSION)。
 
 ## 发布(Maven Central)
 

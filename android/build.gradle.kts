@@ -5,7 +5,7 @@
 //   ./gradlew publishToMavenLocal                 # 本地验证(dry-run)
 //
 // 坐标:group/artifact 见下方 mavenPublishing.coordinates;版本统一取自 ../VERSION。
-// 交付前需在 Central Portal 验证 namespace「com.foru56」(域名所有权),否则上传会被拒。
+// 发布前需在 Central Portal 验证 namespace「io.github.moxiaohao0616-alt」(GitHub 账号验证),否则上传会被拒。
 import com.vanniktech.maven.publish.SonatypeHost
 
 plugins {
@@ -77,7 +77,7 @@ mavenPublishing {
     }
 
     coordinates(
-        groupId = "com.foru56.e2e",
+        groupId = "io.github.moxiaohao0616-alt",
         artifactId = "sdk-android",
         version = sdkVersion,
     )

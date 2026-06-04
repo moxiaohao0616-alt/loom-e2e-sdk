@@ -56,7 +56,7 @@ SDK 解析后凭 `token` 向 `endpoint` 拉取「环境描述符」(只含环境
 
 | 端 | 目标(公开) | 形态 | 坐标 / 名称 |
 |----|------------|------|------------|
-| Android | Maven Central(Sonatype Central Portal) | aar + sources + javadoc,GPG 签名 | `com.foru56.e2e:sdk-android` |
+| Android | Maven Central(Sonatype Central Portal) | aar + sources + javadoc,GPG 签名 | `io.github.moxiaohao0616-alt:sdk-android` |
 | iOS | CocoaPods 公开 trunk | podspec(源码) | `E2ESdk` |
 | Flutter | pub.dev | 纯 Dart 包 | `e2e_sdk` |
 | Harmony | ohpm | 纯 ets 源码包 | `@foru56/e2e-sdk` |
@@ -87,12 +87,12 @@ export OHPM_KEY_PATH=/path/to/ohpm_private.pem   # 发布私钥
 
 发布前还需替换这些**占位**(脚本会编译通过但上传会因占位被拒):
 
-- **Maven 命名空间**:在 Central Portal 验证 `com.foru56` 域名所有权(否则上传被拒)。
+- **Maven 命名空间**:在 Central Portal 验证 `io.github.moxiaohao0616-alt`(用 GitHub 账号验证,无需域名)。
 - **POM 元数据**:`android/build.gradle.kts` 里 `url` / `license` / `scm` / `developers`(标了 `TODO`)。
 - **podspec 元数据**:`ios/E2ESdk.podspec` 的 `source`(必须公开 git + `v<版本>` tag)/ `homepage` / `license`。
 - 工具链:Android 需 JDK 17+(Gradle wrapper 自举);iOS 需 CocoaPods(`gem install cocoapods`)。
 
-## 占位项(交付前替换)
+## 占位项(发布前确认)
 
-- 包名 / artifact 坐标(各端 `com.foru56.e2e` / `E2ESdk` 均为占位),定稿后同步更新平台「API / 文档」栏目的 `src/content/sdkDocs.ts`。
-- deep link scheme `e2e-sdk`(占位)。
+- 许可证(根 `LICENSE` 当前为占位)、各端坐标 / 包名、对外联系邮箱。
+- deep link scheme `e2e-sdk`(占位,各 App 在 manifest/Info.plist 注册)。

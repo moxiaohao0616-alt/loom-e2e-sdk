@@ -7,7 +7,7 @@
 # 默认 --all(= android + ios + flutter,这三端工具链可在 macOS 自举/装齐)。
 # Harmony 需 DevEco/ohpm 工具链(brew 装不了),故独立用 --harmony,不含在 --all 内。
 # 编译并把 SDK 上传到公开仓库:
-#   Android → Maven Central(Sonatype Central Portal),坐标 com.foru56.e2e:sdk-android
+#   Android → Maven Central(Sonatype Central Portal),坐标 io.github.moxiaohao0616-alt:sdk-android
 #   iOS     → CocoaPods 公开 trunk,pod 名 E2ESdk
 #   Flutter → pub.dev,包名 e2e_sdk
 #   Harmony → ohpm,包名 @foru56/e2e-sdk(需 --harmony)
