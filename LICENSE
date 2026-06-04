@@ -1,0 +1,6 @@
+Copyright (c) 2026 loom e2e-test team
+
+All rights reserved. (占位)
+
+TODO:发布前替换为正式许可证全文。若开源,改为 MIT / Apache-2.0 等标准文本,
+并同步各端坐标里的 license 声明(podspec / build.gradle.kts POM / pubspec / oh-package.json5)。

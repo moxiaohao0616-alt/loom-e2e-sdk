@@ -1,0 +1,11 @@
+{
+  // 包名 scope 占位:交付前确认 ohpm 组织 scope(此前 @example 为改名残留,已对齐 foru56)。
+  "name": "@foru56/e2e-sdk",
+  "version": "0.1.0",
+  "description": "e2e-test 环境切换 SDK (HarmonyOS):按平台下发的描述符切环境,只切环境不登录。",
+  "main": "Index.ets",
+  // TODO(交付前替换为对外联系信息与正式许可证)。
+  "author": "foru56 e2e-test team",
+  "license": "MIT",
+  "dependencies": {}
+}

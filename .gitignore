@@ -1,0 +1,28 @@
+# ---- 构建产物 / 缓存(不入库)----
+
+# Android / Gradle
+**/build/
+android/.gradle/
+android/local.properties
+# 注意:gradle/wrapper/gradle-wrapper.jar 需入库(wrapper 的一部分),不要忽略
+
+# iOS / Swift / CocoaPods
+ios/.build/
+Pods/
+*.xcworkspace
+*.xcodeproj/xcuserdata/
+
+# Flutter / Dart
+**/.dart_tool/
+flutter/pubspec.lock
+flutter/.packages
+flutter/build/
+
+# Harmony / ohpm
+oh_modules/
+*.har
+.hvigor/
+
+# 杂项
+.DS_Store
+*.log

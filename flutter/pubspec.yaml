@@ -1,0 +1,13 @@
+name: e2e_sdk
+description: >-
+  e2e-test 环境切换 SDK(Flutter / 纯 Dart):按平台下发的描述符切 baseUrl/Host、
+  应用变量与开关,回传就绪。只切环境、不做登录;正式包默认惰性。
+# 版本与 ../VERSION 保持一致(publish.sh 会同步)。
+version: 0.1.0
+homepage: https://github.com/moxiaohao0616-alt/loom-e2e-sdk
+repository: https://github.com/moxiaohao0616-alt/loom-e2e-sdk
+
+# 纯 Dart 包(只用 dart:io / dart:convert / dart:async 核心库),无外部依赖,
+# 可被任意 Flutter App 直接依赖;也能用纯 dart 工具链 analyze。
+environment:
+  sdk: ">=3.0.0 <4.0.0"

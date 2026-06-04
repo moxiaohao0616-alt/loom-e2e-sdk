@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- 描述符拉取与就绪回传需要网络。 -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <!--
+      集成方需在 App 的 Activity 上注册 deep link intent-filter 以接收激活:
+        <intent-filter>
+          <action android:name="android.intent.action.VIEW" />
+          <category android:name="android.intent.category.DEFAULT" />
+          <category android:name="android.intent.category.BROWSABLE" />
+          <data android:scheme="e2e-sdk" android:host="activate" />
+        </intent-filter>
+      Loom 通过 `adb shell am start -a android.intent.action.VIEW -d "e2e-sdk://activate?..."` 注入。
+    -->
+</manifest>
