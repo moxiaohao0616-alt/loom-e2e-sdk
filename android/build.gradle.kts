@@ -69,7 +69,9 @@ dependencies {
 //   mavenCentralUsername / mavenCentralPassword  → Central Portal 的 user token
 //   signingInMemoryKey / signingInMemoryKeyPassword → GPG armored 私钥及其口令
 mavenPublishing {
-    publishToMavenCentral(SonatypeHost.CENTRAL_PORTAL, automaticRelease = true)
+    // 首发用手动确认:上传到 Central Portal「已校验/待发布」,在网页点 Publish 才永久生效(可逆到此为止)。
+    // 走通后若要 CI 全自动,可改回 automaticRelease = true。
+    publishToMavenCentral(SonatypeHost.CENTRAL_PORTAL, automaticRelease = false)
     // 仅在配置了 GPG 密钥时签名:本地 dry-run(publishToMavenLocal,无密钥)不签名也能验证打包;
     // 真发布到 Central 时 publish.sh 强制注入 SIGNING_KEY → 此处自动启用签名(Central 要求签名)。
     if (project.findProperty("signingInMemoryKey") != null) {
